@@ -11,7 +11,6 @@ I'm a software developer focused on building practical mobile, web, and game app
 - [**RescueX**](https://github.com/fahmida-sultana-rifat/RescueX) — A Pygame human-versus-AI strategy game featuring BFS pathfinding, minimax with alpha-beta pruning, random targets, walls, and strategic hazards.
 - [**Amazon Clone**](https://github.com/fahmida-sultana-rifat/amazon-clone) — A responsive front-end recreation of the Amazon homepage using HTML and CSS.
 - [**Java Projects**](https://github.com/fahmida-sultana-rifat/Java) — A collection of Java mini projects covering object-oriented programming, control flow, classes, objects, and methods.
-- [**C Language Practice**](https://github.com/fahmida-sultana-rifat/Code-in-C-language) — C programming exercises and practice programs focused on core language concepts and problem solving.
 
 ## Technologies
 
@@ -24,7 +23,6 @@ I'm a software developer focused on building practical mobile, web, and game app
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 

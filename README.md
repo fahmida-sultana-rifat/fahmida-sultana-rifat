@@ -4,18 +4,14 @@ I'm a software developer focused on building practical mobile, web, and game app
 
 ## Featured Projects
 
-- [**GrameenSetu**](https://github.com/rehnuma14/GrameenSetu) — A collaborative farm-to-business marketplace connecting farmers directly with buyers through produce listings, live bidding, market trends, messaging, and trust ratings. Built with HTML, CSS, JavaScript, PHP, and MySQL.
+- [**GrameenSetu**](https://github.com/rehnuma14/GrameenSetu) — A collaborative farm-to-business marketplace connecting farmers directly with buyers through produce listings, live bidding, market trends, messaging, and trust ratings. Built with HTML, CSS, JavaScript, PHP, and MySQL. My contributions include the seller dashboard, market trends and charts, and messaging hub.
 - [**EventSphere**](https://github.com/fahmida-sultana-rifat/EventSphere) — A collaborative campus event management platform with role-based workflows, event discovery, registration, attendance tracking, certificates, and post-event engagement. Built with Kotlin, Jetpack Compose, and Firebase.
-- [**JATRA.PAY**](https://github.com/fahmida-sultana-rifat/JATRA.PAY) — A front-end prototype for a cashless public transport payment system using QR and USSD. Built with HTML, CSS, and JavaScript.
+- [**Jatra.Pay — Java Swing**](https://github.com/rehnuma14/Jatra.Pay) — A Java OOP desktop prototype for cashless public transport fare payments, with simulated QR and USSD flows, route and fare validation, receipts, and transaction history.
+- [**JATRA.PAY — Web Prototype**](https://github.com/fahmida-sultana-rifat/JATRA.PAY) — My personal front-end prototype for a cashless public transport payment system using QR and USSD. Built with HTML, CSS, and JavaScript.
 - [**RescueX**](https://github.com/fahmida-sultana-rifat/RescueX) — A Pygame human-versus-AI strategy game featuring BFS pathfinding, minimax with alpha-beta pruning, random targets, walls, and strategic hazards.
 - [**Amazon Clone**](https://github.com/fahmida-sultana-rifat/amazon-clone) — A responsive front-end recreation of the Amazon homepage using HTML and CSS.
 - [**Java Projects**](https://github.com/fahmida-sultana-rifat/Java) — A collection of Java mini projects covering object-oriented programming, control flow, classes, objects, and methods.
 - [**C Language Practice**](https://github.com/fahmida-sultana-rifat/Code-in-C-language) — C programming exercises and practice programs focused on core language concepts and problem solving.
-
-## Collaborative Contributions
-
-- **GrameenSetu:** Contributed to the seller dashboard, live market trends and price charts, and secure messaging hub as part of a team project.
-- **EventSphere:** Collaborated on a campus event platform for discovery, approvals, registration, attendance, certificates, reviews, and post-event engagement.
 
 ## Technologies
 

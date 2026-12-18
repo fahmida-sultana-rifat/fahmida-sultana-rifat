@@ -43,7 +43,20 @@ I previously served as the Social Media and Graphics Coordinator of the IEEE PU-
 
 ## Professional Skills
 
-Content writing, social media management, event coordination, team coordination, organizational management, professional communication, documentation, and administrative support.
+<table>
+  <tr>
+    <td><strong>Communication & Content</strong></td>
+    <td>Content Writing • Professional Communication • Documentation</td>
+  </tr>
+  <tr>
+    <td><strong>Leadership & Coordination</strong></td>
+    <td>Team Coordination • Event Coordination • Organizational Management</td>
+  </tr>
+  <tr>
+    <td><strong>Digital & Operations</strong></td>
+    <td>Social Media Management • Administrative Support</td>
+  </tr>
+</table>
 
 ## Focus
 

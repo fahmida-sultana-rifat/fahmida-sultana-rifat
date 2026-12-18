@@ -1,16 +1,19 @@
 # Hi, I'm Fahmida Sultana 👋
 
-I'm a software developer focused on building practical mobile and web applications. I enjoy turning real-world ideas into accessible, maintainable products and continuously improving through hands-on projects.
+I'm a software developer focused on building practical mobile, web, and game applications. I enjoy turning real-world ideas into accessible, maintainable products and improving my skills through hands-on projects.
 
 ## Featured Projects
 
-- [**EventSphere**](https://github.com/fahmida-sultana-rifat/EventSphere) — A campus event management platform with role-based workflows, event discovery, registration, attendance tracking, and certificate management. Built with Kotlin, Jetpack Compose, and Firebase.
+- [**EventSphere**](https://github.com/fahmida-sultana-rifat/EventSphere) — A collaborative campus event management platform with role-based workflows, event discovery, registration, attendance tracking, certificates, and post-event engagement. Built with Kotlin, Jetpack Compose, and Firebase.
+- [**RescueX**](https://github.com/fahmida-sultana-rifat/RescueX) — A Pygame human-versus-AI strategy game featuring BFS pathfinding, minimax with alpha-beta pruning, random targets, walls, and strategic hazards.
 - [**Amazon Clone**](https://github.com/fahmida-sultana-rifat/amazon-clone) — A responsive front-end recreation of the Amazon homepage using HTML and CSS.
 - [**Java Projects**](https://github.com/fahmida-sultana-rifat/Java) — A collection of Java mini projects covering object-oriented programming, control flow, classes, objects, and methods.
 - [**C Language Practice**](https://github.com/fahmida-sultana-rifat/Code-in-C-language) — C programming exercises and practice programs focused on core language concepts and problem solving.
 
 ## Technologies
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pygame](https://img.shields.io/badge/Pygame-333333?style=for-the-badge&logo=python&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
@@ -22,6 +25,7 @@ I'm a software developer focused on building practical mobile and web applicatio
 ## Focus
 
 - Building intuitive mobile experiences
+- Exploring game AI and pathfinding algorithms
 - Applying clean programming fundamentals
 - Exploring Firebase-backed applications
 - Improving code quality through consistent practice

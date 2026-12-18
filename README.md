@@ -2,22 +2,7 @@
 
 I'm a Computer Science and Engineering undergraduate at Premier University, Chattogram, based in Chattogram, Bangladesh. I build practical mobile, web, and AI-based applications, and I'm interested in software development, cybersecurity, Linux, cloud computing, DevOps, and automation.
 
-I am a Secretary of the IEEE PU-SB WIE Affinity Group and an IEEE Student Member. I previously served as its Social Media and Graphics Coordinator. I also have experience volunteering at conferences and university cultural events.
-
-## Leadership & Volunteering
-
-- **Secretary**, IEEE PU-SB WIE Affinity Group
-- **Former Social Media and Graphics Coordinator**, IEEE PU-SB WIE Affinity Group
-- **IEEE Student Member**
-- Conference Volunteer
-- University Cultural Volunteer
-
-## Skills
-
-**Languages & Development:** C#, Python, Kotlin, Java, C, JavaScript, HTML, CSS
-**Mobile & Cloud:** Android Studio, Jetpack Compose, Firebase
-**Tools & Platforms:** Git, GitHub, Linux Command Line
-**Professional:** Content writing, social media management, event coordination, team coordination, organizational management, professional communication, documentation, and administrative support
+I previously served as the Social Media and Graphics Coordinator of the IEEE PU-SB WIE Affinity Group.
 
 ## Featured Projects
 
@@ -28,6 +13,13 @@ I am a Secretary of the IEEE PU-SB WIE Affinity Group and an IEEE Student Member
 - [**RescueX**](https://github.com/fahmida-sultana-rifat/RescueX) — A Pygame human-versus-AI strategy game featuring BFS pathfinding, minimax with alpha-beta pruning, random targets, walls, and strategic hazards.
 - [**Amazon Clone**](https://github.com/fahmida-sultana-rifat/amazon-clone) — A responsive front-end recreation of the Amazon homepage using HTML and CSS.
 - [**Java Projects**](https://github.com/fahmida-sultana-rifat/Java) — A collection of Java mini projects covering object-oriented programming, control flow, classes, objects, and methods.
+
+## Leadership & Volunteering
+
+- **Secretary**, IEEE PU-SB WIE Affinity Group
+- **Former Social Media and Graphics Coordinator**, IEEE PU-SB WIE Affinity Group
+- Conference Volunteer
+- University Cultural Volunteer
 
 ## Technologies
 
@@ -48,6 +40,10 @@ I am a Secretary of the IEEE PU-SB WIE Affinity Group and an IEEE Student Member
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+## Professional Skills
+
+Content writing, social media management, event coordination, team coordination, organizational management, professional communication, documentation, and administrative support.
 
 ## Focus
 

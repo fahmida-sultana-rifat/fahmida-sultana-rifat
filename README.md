@@ -4,6 +4,7 @@ I'm a software developer focused on building practical mobile, web, and game app
 
 ## Featured Projects
 
+- [**GrameenSetu**](https://github.com/rehnuma14/GrameenSetu) — A collaborative farm-to-business marketplace connecting farmers directly with buyers through produce listings, live bidding, market trends, messaging, and trust ratings. Built with HTML, CSS, JavaScript, PHP, and MySQL.
 - [**EventSphere**](https://github.com/fahmida-sultana-rifat/EventSphere) — A collaborative campus event management platform with role-based workflows, event discovery, registration, attendance tracking, certificates, and post-event engagement. Built with Kotlin, Jetpack Compose, and Firebase.
 - [**JATRA.PAY**](https://github.com/fahmida-sultana-rifat/JATRA.PAY) — A front-end prototype for a cashless public transport payment system using QR and USSD. Built with HTML, CSS, and JavaScript.
 - [**RescueX**](https://github.com/fahmida-sultana-rifat/RescueX) — A Pygame human-versus-AI strategy game featuring BFS pathfinding, minimax with alpha-beta pruning, random targets, walls, and strategic hazards.
@@ -11,9 +12,10 @@ I'm a software developer focused on building practical mobile, web, and game app
 - [**Java Projects**](https://github.com/fahmida-sultana-rifat/Java) — A collection of Java mini projects covering object-oriented programming, control flow, classes, objects, and methods.
 - [**C Language Practice**](https://github.com/fahmida-sultana-rifat/Code-in-C-language) — C programming exercises and practice programs focused on core language concepts and problem solving.
 
-## Collaborative Project
+## Collaborative Contributions
 
-- [**EventSphere**](https://github.com/fahmida-sultana-rifat/EventSphere) — Developed collaboratively with a team for campus event discovery, approval, registration, attendance, certificates, reviews, and post-event engagement.
+- **GrameenSetu:** Contributed to the seller dashboard, live market trends and price charts, and secure messaging hub as part of a team project.
+- **EventSphere:** Collaborated on a campus event platform for discovery, approvals, registration, attendance, certificates, reviews, and post-event engagement.
 
 ## Technologies
 
@@ -22,6 +24,8 @@ I'm a software developer focused on building practical mobile, web, and game app
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)

@@ -1,6 +1,23 @@
-# Hi, I'm Fahmida Sultana 👋
+# Hi, I'm Fahmida Sultana Rifat 👋
 
-I'm a software developer focused on building practical mobile, web, and game applications. I enjoy turning real-world ideas into accessible, maintainable products and improving my skills through hands-on projects.
+I'm a Computer Science and Engineering undergraduate at Premier University, Chattogram, based in Chattogram, Bangladesh. I build practical mobile, web, and AI-based applications, and I'm interested in software development, cybersecurity, Linux, cloud computing, DevOps, and automation.
+
+I am a Secretary of the IEEE PU-SB WIE Affinity Group and an IEEE Student Member. I previously served as its Social Media and Graphics Coordinator. I also have experience volunteering at conferences and university cultural events.
+
+## Leadership & Volunteering
+
+- **Secretary**, IEEE PU-SB WIE Affinity Group
+- **Former Social Media and Graphics Coordinator**, IEEE PU-SB WIE Affinity Group
+- **IEEE Student Member**
+- Conference Volunteer
+- University Cultural Volunteer
+
+## Skills
+
+**Languages & Development:** C#, Python, Kotlin, Java, C, JavaScript, HTML, CSS
+**Mobile & Cloud:** Android Studio, Jetpack Compose, Firebase
+**Tools & Platforms:** Git, GitHub, Linux Command Line
+**Professional:** Content writing, social media management, event coordination, team coordination, organizational management, professional communication, documentation, and administrative support
 
 ## Featured Projects
 
@@ -26,12 +43,17 @@ I'm a software developer focused on building practical mobile, web, and game app
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ## Focus
 
-- Building intuitive mobile experiences
+- Building intuitive Android experiences
 - Developing responsive front-end interfaces
-- Exploring game AI and pathfinding algorithms
-- Applying clean programming fundamentals
-- Exploring Firebase-backed applications
-- Improving code quality through consistent practice
+- Applying AI concepts and algorithmic problem-solving
+- Exploring cybersecurity and Linux systems
+- Learning cloud computing and DevOps practices
+- Automating workflows and organizational processes
